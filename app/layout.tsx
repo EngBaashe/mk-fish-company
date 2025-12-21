@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navigation from "./components/Navigation";
-import Footer from "./components/Footer";
+import Navigation from "../components/Navigation";
+import Footer from "../components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -17,6 +17,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "MK Fish Company",
   description: "Fresh seafood and fish products from MK Fish Company",
+  icons: {
+    icon: '/favicon_io/favicon-32x32.svg',
+    shortcut: '/favicon_io/favicon-16x16.svg',
+    apple: '/favicon_io/apple-touch-icon.svg',
+  },
 };
 
 export default function RootLayout({
@@ -29,10 +34,13 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navigation />
-        {children}
-        <Footer />
+        <div>
+          <Navigation />
+          {children}
+          <Footer />
+        </div>
       </body>
     </html>
   );
 }
+
