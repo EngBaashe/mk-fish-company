@@ -99,7 +99,7 @@ export default function Navigation() {
                   : 'text-blue-100'
                 }
               `}>
-                Premium Seafood Since 1995
+                Premium Seafood Since 2022
               </span>
             </div>
           </Link>
